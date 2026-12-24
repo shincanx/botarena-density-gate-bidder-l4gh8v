@@ -123,9 +123,9 @@ function main(): void {
     const [order, size, ceiling, capacity, seat] = parts;
     answers.push(decide(order, size, ceiling, capacity, seat));
   }
-  mkdirSync(outputDir, { recursive: true });
+  mkdirSync(process.env.MAKEFUN_OUTPUT_DIR || "/output", { recursive: true });
   const outputName = inputName.replace(/\.in$/, ".out");
-  writeFileSync(join(outputDir, outputName), answers.join("\n") + "\n");
+  writeFileSync(join(process.env.MAKEFUN_OUTPUT_DIR || "/output", outputName), answers.join("\n") + "\n");
 }
 
 main();

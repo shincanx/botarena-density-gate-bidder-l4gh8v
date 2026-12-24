@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/shincanx/botarena-density-gate-bidder-l4gh8v/reward.svg)](https://make.fun/c/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
 
 A deterministic bidding strategy for the BotArena sealed-bid delivery duel,
-built for the [make.fun bounty](https://make.fun/c/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+built for the [make.fun bounty](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3) (https://make.fun/c/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
 "Write a deterministic BotArena bidding strategy".
 
 ## How it chooses a bid
